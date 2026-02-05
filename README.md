@@ -200,37 +200,7 @@ Detail-oriented, proactive, and solution-driven, I collaborate closely with deve
 
 
 
----
 
-
-
-\## 🎓 Education
-
-\- \*\*AEC – Software Quality Specialist\*\*, Collège Bois-de-Boulogne (2024–2025)
-
-\- \*\*AEC – Personal Lines Insurance\*\*, Cégep du Vieux Montréal (2017–2018)
-
-\- \*\*DEC – Business Administration / Management\*\*, MICC Québec (2014)
-
-\- \*\*English Proficiency Certificate (CEFR C2)\*\*, London, UK (2011–2013)
-
-\- \*\*Technical Sales Engineer\*\*, ISEC Paris (2005–2007)
-
-\- \*\*BTS Marketing\*\*, Algeria (2003–2006)
-
-
-
----
-
-
-
-\## 🌱 Personal Interests
-
-Technology, home decoration, woodworking, cooking, reading, and creative or relaxing activities.
-
-
-
----
 
 
 
